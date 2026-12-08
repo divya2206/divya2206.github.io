@@ -17,7 +17,7 @@ Some of my conference talks from my Ph.D. can be found on the [Terradynamics Lab
 ## Publications
 
 ### Under Review
-1. Kundan Panta, Divya Ramesh, Yangfan Zhang, Yu Pan, Qing Yin, Tyler K. Ng, George V. Lauder, Bo Cheng. "A robotic fish learns to navigate and hold station in complex wakes with onboard pressure sensing." *Science Robotics* (submitted).
+1. Kundan Panta, <span style="color: #FF60A8;">Divya Ramesh</span>, Yangfan Zhang, Yu Pan, Qing Yin, Tyler K. Ng, George V. Lauder, Bo Cheng. "A robotic fish learns to navigate and hold station in complex wakes with onboard pressure sensing." *Science Robotics* (submitted).
 2. Michael A. Calicchia, <span style="color: #FF60A8;">Divya Ramesh</span>, Yangfan Zhang, Caleb Pipes, George V. Lauder, Rui Ni. "Fluctuating hydrodynamic forces increase fish locomotor variability in turbulence." *J. R. Soc. Interface* (under review). [bioRxiv Preprint](https://doi.org/10.64898/2026.10.13.758844)
 
 ### Peer-Reviewed Journal Articles
