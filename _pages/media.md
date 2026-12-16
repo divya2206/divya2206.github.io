@@ -32,9 +32,9 @@ Dept. of Organismic and Evolutionary Biology News – <a href="https://www.oeb.h
 ## Amphibious fishes moving on mud
 <img src="/assets/KrattBrothers.jpg" alt="Alt text" style="float: left; width: 200px; margin: 60px 20px 10px 0;">
 <p style="margin-left: 220px;">
-Johns Hopkins University Whiting School of Engineering News – <a href="https://engineering.jhu.edu/news/pbss-wild-kratts-visit-chen-lis-terradynamics-lab/" target="_blank">"PBS’s Wild Kratts Visit Chen Li’s Terradynamics Lab"</a>
-<br>
 Journal of Experimental Biology – <a href="https://doi.org/10.1242/jeb.253707">"ECR Spotlight – Divya Ramesh"</a> 
+<br>
+Johns Hopkins University Whiting School of Engineering News – <a href="https://engineering.jhu.edu/news/pbss-wild-kratts-visit-chen-lis-terradynamics-lab/" target="_blank">"PBS’s Wild Kratts Visit Chen Li’s Terradynamics Lab"</a>
 <br>
 Johns Hopkins University Department of Mechanical Engineering News – <a href="https://me.jhu.edu/news/phd-student-shares-work-on-robotics-inspired-by-mudskippers-at-american-physical-society-march-meeting/" target="_blank">"PhD student shares work on robotics inspired by mudskippers at American Physical Society March Meeting"</a> 
 <br>
