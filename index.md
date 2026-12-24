@@ -22,7 +22,7 @@ My research focuses on bio-inspired robotics, locomotion, and collective movemen
 
 [Research](/research/){: .btn .btn--light-outline}
 [Publications](/publications/){: .btn .btn--light-outline}
-[CV](YOUR-CV-LINK){: .btn .btn--light-outline}
+[CV](https://www.dropbox.com/scl/fi/9wnwsjqmmsoar766qeeeo/Divya_Ramesh_CV.pdf?rlkey=61wbbgavd88q6hy6g0h7uaqyd&dl=0){: .btn .btn--light-outline}
 
 I am excited to share that I will join the [Harvard Microrobotics Laboratory](https://www.micro.seas.harvard.edu/), led by Prof. [Robert J. Wood](https://seas.harvard.edu/person/robert-wood), in January 2027 as a Postdoctoral Fellow in the [Harvard John A. Paulson School of Engineering and Applied Sciences](https://seas.harvard.edu/) at [Harvard University](https://www.harvard.edu/).
 
