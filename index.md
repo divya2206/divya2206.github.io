@@ -20,12 +20,6 @@ header:
 
 My research focuses on bio-inspired robotics, locomotion, and collective movement across complex **terrestrial**, **amphibious**, and **aquatic** environments. I study how animals and robots,  solitarily or in groups, interact with their surroundings within these environments. I combine **biomechanics**, **robotics**, and **physics** to uncover principles of animal and robot locomotion, build bio-inspired robots, and inform sensing- and interaction-based approaches for robot movement and control.
 
-<div style="display: flex; flex-wrap: wrap; gap: 2rem; margin: 1rem 0 1.4rem;">
-  <a href="/research/" class="btn btn--primary">Research</a>
-  <a href="/publications/" class="btn btn--light-outline">Publications</a>
-  <a href="[YOUR-CV-LINK](https://www.dropbox.com/scl/fi/9wnwsjqmmsoar766qeeeo/Divya_Ramesh_CV.pdf?rlkey=61wbbgavd88q6hy6g0h7uaqyd&dl=0)" class="btn btn--primary">CV</a>
-</div>
-
 I am excited to share that I will join the [Harvard Microrobotics Laboratory](https://www.micro.seas.harvard.edu/), led by Prof. [Robert J. Wood](https://seas.harvard.edu/person/robert-wood), in January 2027 as a Postdoctoral Fellow in the [Harvard John A. Paulson School of Engineering and Applied Sciences](https://seas.harvard.edu/) at [Harvard University](https://www.harvard.edu/).
 
 I am currently a Postdoctoral Fellow in the [Department of Organismic and Evolutionary Biology](https://www.oeb.harvard.edu/) at [Harvard University](https://www.harvard.edu/). I am a member of the [Lauder Laboratory](https://sites.harvard.edu/glauder/), led by Prof. [George V. Lauder](https://www.oeb.harvard.edu/people/george-v-lauder). My current work is in the kinematics of fish schooling in water and in understanding the hydrodynamic interaction of a fish robot. My previous research focused on animal and robot locomotion on complex 3-D terrain and wet flowable substrates. 
