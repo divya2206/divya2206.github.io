@@ -20,6 +20,11 @@ header:
 
 My research focuses on bio-inspired robotics, locomotion, and collective movement across complex **terrestrial**, **amphibious**, and **aquatic** environments. I study how animals and robots,  solitarily or in groups, interact with their surroundings within these environments. I combine **biomechanics**, **robotics**, and **physics** to uncover principles of animal and robot locomotion, build bio-inspired robots, and inform sensing- and interaction-based approaches for robot movement and control.
 
+<div style="display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0 1.4rem;">
+  <a href="/research/" class="btn btn--primary">Research</a>
+  <a href="/publications/" class="btn btn--light-outline">Publications</a>
+  <a href="[YOUR-CV-LINK](https://www.dropbox.com/scl/fi/9wnwsjqmmsoar766qeeeo/Divya_Ramesh_CV.pdf?rlkey=61wbbgavd88q6hy6g0h7uaqyd&dl=0)" class="btn btn--light-outline">CV</a>
+</div>
 [Research](/research/){: .btn .btn--light-outline}
 [Publications](/publications/){: .btn .btn--light-outline}
 [CV](https://www.dropbox.com/scl/fi/9wnwsjqmmsoar766qeeeo/Divya_Ramesh_CV.pdf?rlkey=61wbbgavd88q6hy6g0h7uaqyd&dl=0){: .btn .btn--light-outline}
